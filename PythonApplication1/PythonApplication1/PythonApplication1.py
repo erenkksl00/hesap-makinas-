@@ -14,7 +14,7 @@ def bol(a, b):
 
 def hesap_makinesi():
     print("=" * 30)
-    print("   🧮 Python Hesap Makinesi")
+    print("    Python Hesap Makinesi")
     print("=" * 30)
 
     while True:
@@ -29,7 +29,7 @@ def hesap_makinesi():
         secim = input("Bir işlem seçin (1-5): ")
 
         if secim == "5":
-            print("\nGüle güle! 👋")
+            print("\nGüle güle! ")
             break
 
         if secim not in ["1", "2", "3", "4"]:
